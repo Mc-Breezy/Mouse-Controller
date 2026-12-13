@@ -10,7 +10,7 @@
 #define DEFAULT_WINDOW_WIDTH 600
 
 /// @brief Finishes the gtk alert dialog prompt if the user is not running the application as root.
-static void on_error_response(GObject *dialog, GAsyncResult *res, gpointer *app)
+static void on_error_response(GObject *dialog, GAsyncResult *res, gpointer app)
 {
     gtk_alert_dialog_choose_finish(GTK_ALERT_DIALOG(dialog), res, NULL);
     g_application_quit(G_APPLICATION(app));
